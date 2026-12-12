@@ -1,2 +1,3 @@
 # lasagan
-Lasagan project starter site
+
+Starter static website. Deployed automatically from the `main` branch via Cloudflare Pages.
